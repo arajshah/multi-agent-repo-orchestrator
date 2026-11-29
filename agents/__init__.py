@@ -1,4 +1,4 @@
-"""Agent package exports for RepoPilot."""
+"""Agent package exports for RepoPilot. It exports AnalystAgent, ImplementationPlannerAgent, PlannerAgent, and ReviewerAgent."""
 
 from agents.analyst import AnalystAgent
 from agents.implementation_planner import ImplementationPlannerAgent
