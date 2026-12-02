@@ -5,6 +5,7 @@ This project is evaluated around three locked demo prompts against `demo_repo/`:
 1. `Explain how user authentication works in this repo`
 2. `Find where rate limiting should be added for the login endpoint`
 3. `Generate the minimal implementation plan for adding email verification`
+All three prompts run against the same locked demo repository.
 
 ## Strongest Demo Runs
 
