@@ -1,4 +1,6 @@
-"""Orchestrator package exports for RepoPilot."""
+"""Orchestrator package exports for RepoPilot.
+Pipeline runs the analyst, planner, reviewer, and implementation agents in order.
+"""
 
 from orchestrator.pipeline import Pipeline
 
