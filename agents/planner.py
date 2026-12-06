@@ -2,6 +2,7 @@
 
 It classifies the incoming task and drafts the workflow the other agents
 follow.
+The planner drafts the workflow; the other agents follow it.
 """
 
 import json
