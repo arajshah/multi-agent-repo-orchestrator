@@ -1,4 +1,5 @@
-"""Fixed end-to-end orchestration pipeline with run artifacts. It runs the analyst, planner, reviewer, and implementation planner agents in sequence and writes the run artifacts."""
+"""Fixed end-to-end orchestration pipeline with run artifacts. It runs the analyst, planner, reviewer, and implementation planner agents in sequence and writes the run artifacts.
+Agents run in sequence: analyst, planner, reviewer, then implementation planner."""
 
 from datetime import datetime
 from pathlib import Path
