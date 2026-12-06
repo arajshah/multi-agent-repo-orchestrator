@@ -2,6 +2,7 @@
 
 It re-checks each stage's output against the task and files review issues
 where they disagree.
+Review issues are filed wherever a stage's output disagrees with the task.
 """
 
 import json
