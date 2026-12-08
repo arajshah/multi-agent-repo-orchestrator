@@ -3,6 +3,7 @@
 Defines the structured output of each pipeline stage: planner, analyst,
 implementation planner, and reviewer, plus a shared base output with
 summaries, findings, confidence, and status.
+The schemas also cover evidence snippets and review issues.
 """
 
 from enum import Enum
