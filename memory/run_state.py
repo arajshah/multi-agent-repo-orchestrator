@@ -3,6 +3,7 @@
 Defines RunState, the mutable model that assembles one run in memory:
 it records the task, inspected files, agent outputs, tool history, and
 final output, and stamps updates as the pipeline progresses.
+It also tracks whether the run has completed or failed.
 """
 
 from datetime import datetime
