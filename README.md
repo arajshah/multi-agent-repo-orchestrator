@@ -189,3 +189,4 @@ Reviewer assessment: Strong and grounded.
 - `docs/architecture.md` — technical architecture notes
 - `docs/architecture.svg` — lightweight architecture diagram artifact
 - `docs/demo-notes.md` — locked demo prompts and strongest walkthrough candidates
+- demo_repo/README.md — notes on the controlled demo backend.
