@@ -2,6 +2,7 @@
 
 Listing, reading, and searching stay read-only, so inspection never changes
 the repo under review.
+The tools return structured results for file listings, text searches, and full or partial file reads.
 """
 
 from pathlib import Path
