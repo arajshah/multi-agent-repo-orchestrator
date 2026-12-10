@@ -1,3 +1,5 @@
+# Runtime dependencies for RepoPilot.
+# Install these with pip before running the CLI.
 pydantic
 requests
 typer
