@@ -1,3 +1,5 @@
+# Local files that should never be committed.
+# Virtual environments, bytecode caches, and run artifacts stay out of the repo.
 .venv/
 __pycache__/
 runs/
