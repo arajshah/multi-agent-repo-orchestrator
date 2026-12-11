@@ -1,4 +1,8 @@
-"""Project configuration scaffold."""
+"""Project configuration scaffold.
+
+Defines the orchestrator settings for the Ollama server URL and default model,
+as well as the paths for run artifacts and the demo repository.
+"""
 
 from dataclasses import dataclass
 import os
