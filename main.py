@@ -1,4 +1,7 @@
-"""CLI entrypoint for RepoPilot."""
+"""CLI entrypoint for RepoPilot.
+
+Wires up the CLI commands and runs the multi-agent repository orchestration pipeline.
+"""
 
 import typer
 
