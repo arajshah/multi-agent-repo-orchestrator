@@ -1,4 +1,7 @@
-"""Schema package exports for RepoPilot. It exports BaseAgentOutput, BaseToolOutput, and RunSummary."""
+"""Schema package exports for RepoPilot. It exports BaseAgentOutput, BaseToolOutput, and RunSummary.
+
+These schemas define the structured outputs passed between agents and tools.
+"""
 
 from schemas.agent_schemas import BaseAgentOutput
 from schemas.run_schemas import RunSummary
