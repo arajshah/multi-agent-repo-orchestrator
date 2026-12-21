@@ -2,6 +2,7 @@
 
 Defines the orchestrator settings for the Ollama server URL and default model,
 as well as the paths for run artifacts and the demo repository.
+Environment variables can override the server URL and model name.
 """
 
 from dataclasses import dataclass
