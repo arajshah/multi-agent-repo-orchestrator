@@ -1,3 +1,4 @@
+# Persisted state shared across orchestrator steps.
 """Lightweight helpers for in-memory run state.
 
 Defines RunState, the mutable model that assembles one run in memory:
