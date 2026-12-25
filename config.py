@@ -1,3 +1,4 @@
+# Central configuration for paths and runtime options.
 """Project configuration scaffold.
 
 Defines the orchestrator settings for the Ollama server URL and default model,
