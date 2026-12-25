@@ -1,3 +1,4 @@
+# Run folder naming and logging helpers
 """Lightweight helpers for console logging and run artifacts."""
 
 from datetime import datetime
