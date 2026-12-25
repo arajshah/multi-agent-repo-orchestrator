@@ -1,3 +1,4 @@
+# Tools for reading and writing run notes.
 """Writable note tool for scratch run output.
 
 Provides write_note, which appends text to a plain-text or markdown
