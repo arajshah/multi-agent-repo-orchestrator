@@ -1,3 +1,4 @@
+# Command line entry point for orchestrator runs.
 """CLI entrypoint for RepoPilot.
 
 Wires up the CLI commands and runs the multi-agent repository orchestration pipeline.
