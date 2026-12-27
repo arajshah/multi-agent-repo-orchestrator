@@ -4,6 +4,7 @@
 Wires up the CLI commands and runs the multi-agent repository orchestration pipeline.
 Commands are defined with Typer.
 Health checks report Ollama reachability, model availability, and generation.
+The pipeline is run through the Typer command line interface.
 """
 
 import typer
