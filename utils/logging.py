@@ -1,5 +1,7 @@
 # Run folder naming and logging helpers
-"""Lightweight helpers for console logging and run artifacts."""
+"""Lightweight helpers for console logging and run artifacts.
+Run folders and slugs are named from the run timestamp.
+"""
 
 from datetime import datetime
 from enum import Enum
