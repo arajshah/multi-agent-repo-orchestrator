@@ -3,6 +3,7 @@
 It classifies the incoming task and drafts the workflow the other agents
 follow.
 The planner drafts the workflow; the other agents follow it.
+Recommended tools are filtered against a supported set and deduplicated.
 """
 
 import json
