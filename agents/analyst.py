@@ -3,6 +3,7 @@
 It inspects the files a task touches and returns evidence snippets the
 planner can build on.
 It only reads files; it never writes to the repository.
+Code search queries are limited to eight per task.
 """
 
 import json
