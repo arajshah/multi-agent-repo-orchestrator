@@ -1,6 +1,7 @@
 # Run folder naming and logging helpers
 """Lightweight helpers for console logging and run artifacts.
 Run folders and slugs are named from the run timestamp.
+JSON artifacts are written with sorted keys and two-space indentation.
 """
 
 from datetime import datetime
