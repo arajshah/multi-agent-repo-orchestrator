@@ -1,4 +1,4 @@
-"""Minimal Ollama HTTP client helpers."""
+"""Minimal Ollama HTTP client helpers. Generated response text is stripped of leading and trailing whitespace."""
 
 from typing import Any
 
