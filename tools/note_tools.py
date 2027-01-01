@@ -4,6 +4,7 @@
 Provides write_note, which appends text to a plain-text or markdown
 file, creating parent directories as needed, and record_note, a
 compatibility wrapper kept for the scaffolded package export.
+Write results report the number of characters appended on success or an error message on failure.
 """
 
 from pathlib import Path
