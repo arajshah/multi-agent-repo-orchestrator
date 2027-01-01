@@ -1,6 +1,6 @@
 # RepoPilot
 
-RepoPilot is a local multi-agent software engineering copilot built around a fixed role-specialized pipeline. It uses Ollama for local inference, inspects a target repository with a controlled tool layer, and produces grounded codebase explanations plus reviewer-checked implementation plans. The current project ships with a small demo backend in `demo_repo/` and a complete artifact trail for every run.
+RepoPilot is a local multi-agent software engineering copilot built around a fixed role-specialized pipeline. It uses Ollama for local inference, inspects a target repository with a controlled tool layer, and produces grounded codebase explanations plus reviewer-checked implementation plans. The current project ships with a small demo backend in `demo_repo/` and a complete artifact trail for every run. The command-line interface accepts a repository path and an engineering task without modifying the target repository.
 
 ![RepoPilot demo](docs/demo.gif)
 
